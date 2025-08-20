@@ -1,0 +1,24 @@
+{
+  "name": "marp-presentation",
+  "version": "1.0.0",
+  "description": "Marp presentation project",
+  "scripts": {
+    "build": "marp slides.md --output dist/slides.html",
+    "build:pdf": "marp slides.md --pdf --output dist/slides.pdf",
+    "build:pptx": "marp slides.md --pptx --output dist/slides.pptx",
+    "watch": "marp --watch slides.md --output dist/slides.html",
+    "serve": "marp --server slides.md",
+    "preview": "marp --preview slides.md"
+  },
+  "devDependencies": {
+    "@marp-team/marp-cli": "^3.4.0"
+  },
+  "keywords": [
+    "marp",
+    "presentation",
+    "slides",
+    "markdown"
+  ],
+  "author": "",
+  "license": "MIT"
+}
